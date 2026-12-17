@@ -1,0 +1,4 @@
+v1 tanpa aturan baru: 0.01
+v1 dengan aturan baru: 0.08
+v2 tanpa aturan baru: 0.04
+v2 dengan aturan baru: 0.14

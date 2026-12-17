@@ -1,0 +1,7 @@
+model,parameter,val_macro_f1
+NaiveBayes,0.1,0.9717
+NaiveBayes,0.5,0.9661
+NaiveBayes,1.0,0.966
+LogReg,0.1,0.9548
+LogReg,1.0,0.9717
+LogReg,10.0,0.9717
