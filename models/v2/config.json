@@ -1,0 +1,19 @@
+{
+  "versi": "v2",
+  "model": "NaiveBayes",
+  "parameter": 0.1,
+  "seed": 42,
+  "ambang_mirip": 0.7,
+  "tfidf": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "sublinear_tf": true
+  },
+  "n_train": 819,
+  "n_val": 177,
+  "n_test": 169,
+  "scikit_learn": "1.9.1"
+}
