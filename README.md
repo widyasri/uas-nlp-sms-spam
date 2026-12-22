@@ -13,9 +13,12 @@ Contoh input: `Selamat! Anda menang Rp10jt, klik www.hadiah-gratis.com` (keluara
 - `prepare.py`: membuat `data/data_bersih.csv` dari data mentah
 - `train.py`: split per kelompok SMS mirip, pelatihan, evaluasi, penyimpanan
 - `app.py`: aplikasi, validasi, log, koreksi pengguna
-- `models/v1`: model, vectorizer, pemetaan label, konfigurasi
-- `evaluasi/v1`: skor validation, skor test, daftar kesalahan
+- `models/v1 dan models/v2`: model, vectorizer, pemetaan label, konfigurasi
+- `evaluasi/v1 dan evaluasi/v2`: skor validation, skor test, daftar kesalahan
 - `logs/log_demo.csv`: log anonim (dibuat saat aplikasi dipakai)
+- `buat_grafik.py`: membuat gambar confusion matrix dan grafik v1 vs v2 (hasil di `evaluasi/`)
+- `2313231032_Km_Widya_Sri_M__ProjectUTS_NLP.ipynb`: notebook UTS (data dan preprocessing)
+- `UAS_NLP_Online.ipynb`: notebook UAS (menjalankan aplikasi di Colab)
 
 ## Siklus umpan balik
     python train.py --versi v2 --feedback logs/log_demo.csv
